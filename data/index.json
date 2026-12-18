@@ -1,0 +1,43 @@
+{
+  "schema_version": "plykit-awesome-prompts-v1",
+  "repo_name": "awesome-qwen-image-3-prompts",
+  "model_slug": "qwen-image",
+  "official_model_name": "Alibaba Qwen Image 3",
+  "official_maker": "Alibaba",
+  "canonical_url": "https://plykit.ai/qwen-image",
+  "modes": [
+    "text-to-image"
+  ],
+  "credit_summary_en": "The current specifications page lists a starting price of 60 credits. Configuration-specific quotes and actual deductions are pending reconciliation. This is not a fixed price for every setting.",
+  "prompt_count": 4,
+  "prompts": [
+    {
+      "id": "qi-bilingual-poster",
+      "title_en": "Bilingual poster",
+      "title_zh": "双语海报",
+      "mode": "quick-start",
+      "file": "prompts/qi-bilingual-poster.md"
+    },
+    {
+      "id": "qi-dashboard",
+      "title_en": "Structured layout",
+      "title_zh": "分区布局",
+      "mode": "quick-start",
+      "file": "prompts/qi-dashboard.md"
+    },
+    {
+      "id": "qi-water-cycle",
+      "title_en": "Illustrated process",
+      "title_zh": "流程图解",
+      "mode": "quick-start",
+      "file": "prompts/qi-water-cycle.md"
+    },
+    {
+      "id": "qi-product-concept",
+      "title_en": "Product concept",
+      "title_zh": "产品概念图",
+      "mode": "quick-start",
+      "file": "prompts/qi-product-concept.md"
+    }
+  ]
+}
